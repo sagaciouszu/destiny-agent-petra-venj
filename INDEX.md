@@ -47,6 +47,7 @@
 | File | Purpose |
 |------|---------|
 | `voice/petra-venj-voice-core.md` | core voice DNA |
+| `voice/petra-venj-voice-quotes.md` | verified voice quotes |
 
 ## World
 
